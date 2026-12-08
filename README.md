@@ -70,7 +70,7 @@ Wichtig: Gemini rechnet **nicht selbst**. Die Zahlen kommen immer aus dem JavaSc
 ### Installation Version 1
 
 1. n8n öffnen. Oben rechts auf **…** klicken, dann **Import from File**.
-2. Die Datei `KI-Agent-Aktuariat-PKV.json` wählen.
+2. Die Datei `workflow/KI-Agent-Aktuariat-PKV.json` wählen.
 3. Auf den Knoten **Gemini** doppelklicken. Bei *Credential* deinen Gemini-API-Schlüssel auswählen (den gleichen wie beim Lead-Workflow).
 4. Bei *Model* ein Gemini-Modell aus der Liste wählen, z. B. `gemini-3.5-flash`.
 5. Speichern. Unten auf **Open chat** klicken und eine Frage stellen.
